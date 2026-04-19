@@ -1,0 +1,13 @@
+# Dataset output
+/dataset/phrases/**
+
+# Keep the folder structure if needed
+!/dataset/phrases/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
