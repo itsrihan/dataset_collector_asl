@@ -17,10 +17,10 @@ install req.txt
 
 ## Current collection behavior
 
-- FRAMES = 24
-- Countdown = 1 second
+- FRAMES = 35
+- Countdown = Customisable
 - Saves sequences to dataset/phrases/<phrase>/<index>.npy
-- Expected saved shape = (24, 195)
+- Expected saved shape = (35, 195)
 
 ## MediaPipe runtime settings
 
